@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Website</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="theme-toggle">
+    <button id="themeBtn" aria-label="Toggle theme">
+      <i class="fas fa-moon"></i>
+    </button>
+  </div>
+  <nav class="navbar">
+    <div class="container">
+      <a href="#" class="logo">MY<span>PROFILE</span></a>
+      <button class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <header class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-title">Hello, I'm <span class="highlight">Nashvan</span></h1>
+        <p class="hero-subtitle">Web Developer & Designer</p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn primary">Hire Me</a>
+          <a href="#portfolio" class="btn secondary">View Work</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="glow-effect"></div>
+        <img src="log.png" alt="Profile" class="profile-img">
+      </div>
+    </div>
+  </header>
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <div class="about-content">
+        <div class="about-text">
+          <h3>Premium Quality Developer</h3>
+          <p>With over 1 year of experience creating high-end websites and applications for clients worldwide. Specializing in responsive design, performance optimization, and cutting-edge technologies.</p>
+          <div class="skills">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>HTML/CSS</span>
+                <span>98%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="98"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>JavaScript</span>
+                <span>50%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="50"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>UI/UX Design</span>
+                <span>70%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="70"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-image">
+          <div class="floating-boxes">
+            <div class="box box1"><img class="html" src="html.png" alt="HTML logo"></div>
+            <div class="box box2"><img class="css" src="css.png" alt="CSS logo"></div>
+            <div class="box box3"><img class="js" src="js.png" alt="JavaScript logo"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="section-title">My <span>Services</span></h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <h3>Premium Development</h3>
+          <p>Custom, high-performance websites with clean code and modern technologies.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-paint-brush"></i>
+          </div>
+          <h3>Design</h3>
+          <p>Exclusive, luxury designs tailored to your brand identity and audience.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3>Performance Optimization</h3>
+          <p>Speed optimization to ensure your site loads instantly for all visitors.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+      <div class="contact-content">
+        <div class="contact-info">
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h3>💌 Email</h3>
+              <p>mrrobote19@gmail.com</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h3>📞 Phone</h3>
+              <p>+91 8606002154</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h3>📍Location</h3>
+              <p>Kerala, Malappuram</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" name="name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" name="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <select name="subject" required>
+              <option value="" disabled selected>Select a Subject</option>
+              <option value="Web Development">Web Development</option>
+              <option value="Design">Design</option>
+              <option value="Performance Optimization">Performance Optimization</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <textarea name="message" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn primary">
+            <i class="fab fa-whatsapp"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-about">
+          <a href="#" class="logo"><span>Profile</span></a>
+          <p>Premium quality web development and design services for discerning clients.</p>
+        </div>
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h3>Follow Me</h3>
+          <div class="social-links">
+            <a href="https://www.instagram.com/imnashvan"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/nashvan-m-863294373"><i class="fab fa-linkedin"></i></a>
+            <a href="https://t.me/+918606002154"><i class="fab fa-telegram"></i></a>
+            <a href="https://wa.me/+918606002154"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Profile. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="modal" id="vipModal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>VIP Access</h2>
+      <p>Enter your VIP code to access exclusive content and features.</p>
+      <form id="vipForm">
+        <div class="form-group">
+          <input type="password" name="vipCode" placeholder="VIP Code" required>
+        </div>
+        <button type="submit" class="btn primary">Access</button>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
